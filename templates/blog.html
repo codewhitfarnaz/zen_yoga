@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block content %}
+    {% load static %}
+    <!-- Page Header Start -->
+    <div class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2>مقالات یوگا</h2>
+                </div>
+                <div class="col-12">
+                    <a href="">خانه</a>
+                    <a href="">مقاله یوگا</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- Blog Start -->
+    <div class="blog">
+        <div class="container">
+            <div class="section-header text-center wow zoomIn" >
+                <p>مقاله</p>
+                <h2>اخرین مقاله</h2>
+            </div>
+            <div class="row blog-page">
+            {% for article in articles %}
+                <div class="col-lg-4 col-md-6 wow fadeInUp" >
+                        <div class="blog-item">
+                            <div class="blog-img">
+                                <img 
+                                        src="{{ article.image.url }}"
+                                        alt={{ article.title }}>
+                            </div>
+                            <div class="blog-text">
+                                <h2>Lorem ipsum dolor</h2>
+                                <div class="blog-meta">
+                                    <p><i class="far fa-list-alt"></i>{{ article.title }}</p>
+                                    <p><i class="far fa-calendar-alt"></i>{{ article.created_up }}</p>
+                                    <p><i class="far fa-comments"></i>5</p>
+                                </div>
+                                <p>
+                                    {{ article.content }}
+                                </p>
+                                <a class="btn" href="">بیشتر بدانید<i class="fa fa-angle-right"></i></a>
+                            </div>
+                        </div>
+                        </div>
+                    {% endfor %}
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled"><a class="page-link" href="#">قبلی</a></li>
+                        <li class="page-item"><a class="page-link" href="#">۱</a></li>
+                        <li class="page-item active"><a class="page-link" href="#">۲</a></li>
+                        <li class="page-item"><a class="page-link" href="#">۳</a></li>
+                        <li class="page-item"><a class="page-link" href="#">بعدی</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+{% endblock %}
