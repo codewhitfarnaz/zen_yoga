@@ -1,76 +1,112 @@
-# 🧘 Zen Yoga
-
-A modern and responsive website for a Yoga Academy, designed to provide visitors with information about the academy, yoga services, educational programs, packages, articles, and registration.
-
-The website provides an easy and user-friendly way for visitors to explore the academy, find its location, contact the academy, register for courses, and access social media platforms.
 
 
-## ✨ Features
+🧘‍♀️ زن یوگا (Zen Yoga)
 
-- 🏠 **Home Page**
-  - Introduction to Zen Yoga
-  - Quick access to important sections
-  - Modern and responsive design
+یک وب‌سایت مدرن و واکنش‌گرا برای آکادمی یوگا که با هدف ارائه اطلاعات درباره آکادمی، خدمات یوگا، برنامه‌های آموزشی، پکیج‌ها، مقالات و ثبت‌نام طراحی شده است.
 
-- 🧘 **Yoga Services**
-  - Browse available yoga services
-  - View information about each service
+این وب‌سایت به بازدیدکنندگان امکان می‌دهد به‌راحتی آکادمی را بررسی کنند، موقعیت مکانی آن را پیدا کنند، با آکادمی تماس بگیرند، در دوره‌ها ثبت‌نام کنند و به شبکه‌های اجتماعی دسترسی داشته باشند.
 
-- 📚 **Training & Courses**
-  - Explore available educational programs
-  - Learn about different yoga training courses
+✨ امکانات
 
-- 📦 **Packages**
-  - View available training and service packages
-  - Choose a suitable package
+🏠 صفحه اصلی
 
-- 📝 **Registration**
-  - Access the registration section
-  - Register for available courses and programs
+معرفی Zen Yoga
 
-- 📰 **Blog & Articles**
-  - Read educational and informative articles
-  - Content related to yoga, wellness, health, and lifestyle
+دسترسی سریع به بخش‌های مهم
 
-- 👩‍🏫 **About Us**
-  - Learn more about Zen Yoga
-  - Information about the academy and its goals
+طراحی مدرن و واکنش‌گرا
 
-- 📞 **Contact Us**
-  - Contact the academy directly
-  - Access contact information
 
-- 📍 **Location**
-  - Find the academy address
-  - Easily locate the training center
+🧘‍♀️ خدمات یوگا
 
-- 📱 **Social Media**
-  - Instagram
-  - Telegram
-  - LinkedIn
+مشاهده خدمات مختلف یوگا
 
-- 📞 **Direct Phone Contact**
-  - Visitors can directly call the academy for information and registration
+مشاهده اطلاعات مربوط به هر خدمت
 
----
 
-## 🛠️ Technologies
+📚 آموزش و دوره‌ها
 
-This project is developed using:
+مشاهده برنامه‌های آموزشی موجود
 
-- 🐍 Python
-- 🌐 Django
-- HTML5
-- CSS3
-- JavaScript
-- SQLite
-- Django Templates
+آشنایی با دوره‌های مختلف آموزش یوگا
 
----
 
-## 📂 Project Structure
+📦 پکیج‌ها
 
-```text
+مشاهده پکیج‌های آموزشی و خدماتی
+
+انتخاب پکیج مناسب
+
+
+📝 ثبت‌نام
+
+دسترسی به بخش ثبت‌نام
+
+ثبت‌نام در دوره‌ها و برنامه‌های موجود
+
+
+📰 وبلاگ و مقالات
+
+مطالعه مقالات آموزشی و اطلاعاتی
+
+مطالب مرتبط با یوگا، سلامت، تندرستی و سبک زندگی
+
+
+👩‍🏫 درباره ما
+
+آشنایی با Zen Yoga
+
+اطلاعات درباره آکادمی و اهداف آن
+
+
+📞 تماس با ما
+
+تماس مستقیم با آکادمی
+
+دسترسی به اطلاعات تماس
+
+
+📍 موقعیت مکانی
+
+مشاهده آدرس آکادمی
+
+پیدا کردن آسان مرکز آموزشی
+
+
+📱 شبکه‌های اجتماعی
+
+Instagram
+
+Telegram
+
+LinkedIn
+
+
+📞 تماس مستقیم تلفنی
+
+بازدیدکنندگان می‌توانند برای دریافت اطلاعات و ثبت‌نام، مستقیماً با آکادمی تماس تلفنی برقرار کنند.
+
+🛠️ تکنولوژی‌های استفاده‌شده
+
+این پروژه با استفاده از تکنولوژی‌های زیر توسعه داده شده است:
+
+🐍 Python
+
+🌐 Django
+
+HTML5
+
+CSS3
+
+JavaScript
+
+SQLite
+
+Django Templates
+
+
+📂 ساختار پروژه
+
 zenyoga/
 │
 ├── blog/
